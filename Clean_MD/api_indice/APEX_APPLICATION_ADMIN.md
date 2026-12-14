@@ -1,0 +1,38 @@
+# APEX_APPLICATION_ADMIN — subprogramas (APEX 24.2)
+Fonte: https://docs.oracle.com/en/database/oracle/apex/24.2/aeapi/APEX_APPLICATION_ADMIN.html
+
+## APEX_APPLICATION_ADMIN
+The APEX_APPLICATION_ADMIN package provides APIs to modify application attributes of installed Oracle APEX applications.
+
+- Constants and Data Types
+- GET_APPLICATION_ALIAS Function
+- GET_APPLICATION_NAME Function
+- GET_APPLICATION_STATUS Function
+- GET_APPLICATION_VERSION Function
+- GET_AUTHENTICATION_SCHEME Function
+- GET_BUILD_OPTION_STATUS Function Signature 1
+- GET_BUILD_OPTION_STATUS Function Signature 2
+- GET_BUILD_STATUS Function
+- GET_GLOBAL_NOTIFICATION Function
+- GET_FILE_STORAGE Function
+- GET_IMAGE_PREFIX Function
+- GET_MAX_SCHEDULER_JOBS Function
+- GET_NO_PROXY_DOMAINS Function
+- GET_PARSING_SCHEMA Function
+- GET_PASS_ECID Function
+- GET_PROXY_SERVER Function
+- SET_APPLICATION_ALIAS Procedure
+- SET_APPLICATION_NAME Procedure
+- SET_APPLICATION_STATUS Procedure
+- SET_APPLICATION_VERSION Procedure
+- SET_AUTHENTICATION_SCHEME Procedure
+- SET_BUILD_OPTION_STATUS Procedure
+- SET_BUILD_STATUS Procedure
+- SET_FILE_STORAGE Procedure
+- SET_GLOBAL_NOTIFICATION Procedure
+- SET_IMAGE_PREFIX Procedure
+- SET_MAX_SCHEDULER_JOBS Procedure
+- SET_PARSING_SCHEMA Procedure
+- SET_PASS_ECID Procedure
+- SET_PROXY_SERVER Procedure
+- SET_REMOTE_SERVER Procedure

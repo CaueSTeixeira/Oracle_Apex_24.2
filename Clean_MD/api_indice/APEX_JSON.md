@@ -1,0 +1,64 @@
+# APEX_JSON — subprogramas (APEX 24.2)
+Fonte: https://docs.oracle.com/en/database/oracle/apex/24.2/aeapi/APEX_JSON.html
+
+## APEX_JSON
+This package includes utilities that parse and generate JSON.
+
+- APEX_JSON Overview and Examples
+- Constants and Data Types
+- CLOSE_ALL Procedure
+- CLOSE_ARRAY Procedure
+- CLOSE_OBJECT Procedure
+- DOES_EXIST Function
+- FIND_PATHS_LIKE Function
+- FLUSH Procedure
+- FREE_OUTPUT Procedure
+- GET_BOOLEAN Function
+- GET_CLOB Function
+- GET_CLOB_OUTPUT Function
+- GET_COUNT Function
+- GET_DATE Function
+- GET_MEMBERS Function
+- GET_NUMBER Function
+- GET_SDO_GEOMETRY Function
+- GET_T_NUMBER Function
+- GET_T_VARCHAR2 Function
+- GET_VALUE Function
+- GET_VALUE_KIND Function
+- GET_VARCHAR2 Function
+- INITIALIZE_CLOB_OUTPUT Procedure
+- INITIALIZE_OUTPUT Procedure
+- OPEN_ARRAY Procedure
+- OPEN_OBJECT Procedure
+- PARSE Procedure Signature 1
+- PARSE Procedure Signature 2
+- STRINGIFY Function Signature 1
+- STRINGIFY Function Signature 2
+- STRINGIFY Function Signature 3
+- STRINGIFY Function Signature 4
+- STRINGIFY Function Signature 5
+- TO_MEMBER_NAME Function
+- TO_XMLTYPE Function
+- TO_XMLTYPE_SQL Function
+- WRITE Procedure Signature 1
+- WRITE Procedure Signature 2
+- WRITE Procedure Signature 3
+- WRITE Procedure Signature 4
+- WRITE Procedure Signature 5
+- WRITE Procedure Signature 6
+- WRITE Procedure Signature 7
+- WRITE Procedure Signature 8
+- WRITE Procedure Signature 9
+- WRITE Procedure Signature 10
+- WRITE Procedure Signature 11
+- WRITE Procedure Signature 12
+- WRITE Procedure Signature 13
+- WRITE Procedure Signature 14
+- WRITE Procedure Signature 15
+- WRITE Procedure Signature 16
+- WRITE Procedure Signature 17
+- WRITE Procedure Signature 18
+- WRITE Procedure Signature 19
+- WRITE Procedure Signature 20
+- WRITE Procedure Signature 21
+- WRITE_CONTEXT Procedure
