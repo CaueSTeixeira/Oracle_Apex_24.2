@@ -1,0 +1,61 @@
+# APEX_APPLICATION_INSTALL — subprogramas (APEX 24.2)
+Fonte: https://docs.oracle.com/en/database/oracle/apex/24.2/aeapi/APEX_APPLICATION_INSTALL.html
+
+## APEX_APPLICATION_INSTALL
+The APEX_APPLICATION_INSTALL package provides many methods to modify application attributes during the Oracle APEX application installation process.
+
+- About the APEX_APPLICATION_INSTALL API
+- Attributes Manipulated by APEX_APPLICATION_INSTALL
+- Import Data Types
+- Import Script Examples
+- CLEAR_ALL Procedure
+- GENERATE_APPLICATION_ID Procedure
+- GENERATE_OFFSET Procedure
+- GET_APPLICATION_ALIAS Function
+- GET_APPLICATION_ID Function
+- GET_APPLICATION_NAME Function
+- GET_AUTHENTICATION_SCHEME Function
+- GET_AUTO_INSTALL_SUP_OBJ Function
+- GET_BUILD_STATUS Function
+- GET_IMAGE_PREFIX Function
+- GET_INFO Function
+- GET_KEEP_BACKGROUND_EXECS Function
+- GET_KEEP_SESSIONS Function
+- GET_MAX_SCHEDULER_JOBS Function
+- GET_NO_PROXY_DOMAINS Function
+- GET_OFFSET Function
+- GET_PASS_ECID Function
+- GET_PROXY Function
+- GET_REMOTE_SERVER_AI_ATTRS Function
+- GET_REMOTE_SERVER_AI_HEADERS Function
+- GET_REMOTE_SERVER_AI_MODEL Function
+- GET_REMOTE_SERVER_BASE_URL Function
+- GET_REMOTE_SERVER_DEFAULT_DB Function
+- GET_REMOTE_SERVER_HTTPS_HOST Function
+- GET_REMOTE_SERVER_SQL_MODE Function
+- GET_REST_SOURCE_CATALOG_GROUP Function
+- GET_SCHEMA Function
+- GET_THEME_ID Function
+- GET_WORKSPACE_ID Function
+- INSTALL Procedure
+- REMOVE_APPLICATION Procedure
+- SET_APPLICATION_ALIAS Procedure
+- SET_APPLICATION_ID Procedure
+- SET_APPLICATION_NAME Procedure
+- SET_AUTHENTICATION_SCHEME Procedure
+- SET_AUTO_INSTALL_SUP_OBJ Procedure
+- SET_BUILD_STATUS Function
+- SET_IMAGE_PREFIX Procedure
+- SET_KEEP_BACKGROUND_EXECS Procedure
+- SET_KEEP_SESSIONS Procedure
+- SET_MAX_SCHEDULER_JOBS Procedure
+- SET_OFFSET Procedure
+- SET_PASS_ECID Procedure
+- SET_PROXY Procedure
+- SET_REMOTE_SERVER Procedure
+- SET_REST_SOURCE_CATALOG_GROUP Procedure
+- SET_SCHEMA Procedure
+- SET_THEME_ID Procedure
+- SET_WORKSPACE_ID Procedure
+- SET_WORKSPACE Procedure
+- SUSPEND_BACKGROUND_EXECS Procedure
