@@ -3,8 +3,8 @@
 Origem: HTML oficial da Oracle (APEX 24.2). Convertido para Markdown limpo (sem menus/imagens/links internos).
 Tokens estimados = caracteres / 4 (aproximação).
 
-## Camada 1 — carregar SEMPRE no projeto (~4,7 mil tokens)
-- 00_indice_apex_api.md  — pacotes APEX_* e nomes de todos os subprogramas (evita inventar API)
+## Camada 1 — carregar SEMPRE no projeto (~12,7 mil tokens)
+- 00_indice_apex_api.md  — os 61 pacotes APEX_* da 24.2 e nomes de todos os subprogramas (evita inventar API)
 - 00_indice_js_api.md    — namespaces apex.* e membros (política: JS só em último caso)
 
 ## Camada 2 — carregar como arquivos do projeto (recuperados sob demanda)
